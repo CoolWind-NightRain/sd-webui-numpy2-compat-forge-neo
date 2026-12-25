@@ -2,7 +2,7 @@
 
 ## 1. 适用范围
 
-- 生效环境：Forge Neo 的NumPy **≥2.0**）。**不降级 NumPy、不修改任何 pip 包。**
+- 生效环境：Forge Neo 的NumPy **≥2.0**。**不降级 NumPy、不修改任何 pip 包。**
 - 生效对象：所有在 Forge `scripts.load_scripts()` 阶段加载的扩展脚本（本扩展通过
   `metadata.ini` 的 `Before` 字段排在现有全部 13 个扩展之前，不依赖目录名首字母）。
   如果以后新增扩展的目录名排在 `sd-webui-numpy2-compat-forge-neo` 之前，请把它的
