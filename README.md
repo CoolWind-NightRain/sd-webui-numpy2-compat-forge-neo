@@ -1,10 +1,8 @@
 # NumPy 2.x 兼容扩展（Forge Neo）
 
-目录：`E:\Stable Diffusion WebUI Forge Neo\extensions\sd-webui-numpy2-compat-forge-neo`
-
 ## 1. 适用范围
 
-- 目标运行时：Forge Neo 自带的 `E:\Stable Diffusion WebUI Forge Neo\python\python.exe`
+- 目标运行时：Forge Neo 自带的 `python\python.exe`
   （Python 3.13.11 + NumPy **2.3.5**）。**不降级 NumPy、不修改任何 pip 包。**
 - 生效对象：所有在 Forge `scripts.load_scripts()` 阶段加载的扩展脚本（本扩展通过
   `metadata.ini` 的 `Before` 字段排在现有全部 13 个扩展之前，不依赖目录名首字母）。
